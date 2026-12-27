@@ -42,7 +42,7 @@
   <script id="tailwind-config">
     tailwind.config={darkMode:"class",theme:{extend:{colors:{"primary":"#b5000b","primary-container":"#e30613","on-primary":"#ffffff","on-primary-container":"#fff5f3","surface":"#ffffff","surface-container":"#e6eff8","surface-container-low":"#ecf5fe","surface-container-lowest":"#ffffff","surface-container-high":"#e0e9f2","surface-container-highest":"#e5e5e5","on-surface":"#141d23","on-surface-variant":"#5e3f3b","outline-variant":"#e9bcb6","outline":"#936e69","secondary":"#5d5e61","background":"#ffffff","inverse-surface":"#293138","inverse-on-surface":"#e9f2fb","primary-fixed":"#ffdad5"},borderRadius:{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},spacing:{"margin-desktop":"48px","container-max":"1200px","margin-mobile":"16px","base":"8px","gutter":"24px"},fontFamily:{"headline-md":["Hanken Grotesk"],"body-md":["Inter"],"label-sm":["Inter"],"body-lg":["Inter"],"display-lg":["Hanken Grotesk"],"display-lg-mobile":["Hanken Grotesk"]},fontSize:{"headline-md":["24px",{"lineHeight":"32px","fontWeight":"600"}],"body-md":["16px",{"lineHeight":"24px","fontWeight":"400"}],"label-sm":["13px",{"lineHeight":"16px","letterSpacing":"0.05em","fontWeight":"600"}],"body-lg":["18px",{"lineHeight":"28px","fontWeight":"400"}],"display-lg":["48px",{"lineHeight":"56px","letterSpacing":"-0.02em","fontWeight":"700"}],"display-lg-mobile":["36px",{"lineHeight":"42px","letterSpacing":"-0.02em","fontWeight":"700"}]}}}}
   </script>
-  <style>.material-symbols-outlined{font-variation-settings:'FILL' 0,'wght' 400,'GRAD' 0,'opsz' 24;}.hero-clip{clip-path:polygon(0 0,100% 0,100% 90%,0% 100%);}</style>
+  <style>.material-symbols-outlined{font-variation-settings:'FILL' 0,'wght' 400,'GRAD' 0,'opsz' 24;}.hero-clip{clip-path:polygon(0 0,100% 0,100% calc(100% - 32px),0% 100%);}@media(min-width:768px){.hero-clip{clip-path:polygon(0 0,100% 0,100% 90%,0% 100%);}}</style>
 </head>
 <body style="background:#ffffff !important;color:#141d23 !important;" class="bg-white text-on-surface font-body-md">
 
@@ -67,38 +67,39 @@
 </header>
 
 <main>
-  <section class="relative py-10 md:py-32 hero-clip overflow-hidden" style="background:#ecf5fe;">
+  <section class="relative pt-8 pb-20 md:py-32 hero-clip overflow-hidden" style="background:#ecf5fe;">
     <div class="max-w-container-max mx-auto px-margin-mobile md:px-4 md:px-margin-desktop flex flex-col md:flex-row items-center gap-8 md:gap-16 relative z-10">
-      <div class="flex-1 space-y-8">
+      <div class="flex-1 w-full space-y-6 md:space-y-8">
         <div class="inline-flex items-center gap-2 px-3 py-1 bg-primary/10 border-l-4 border-primary">
-          <span class="font-label-sm text-label-sm text-primary uppercase tracking-widest">Dietwil · Zürich · Aargau · Zug · Luzern · Schwyz</span>
+          <span class="font-label-sm text-label-sm text-primary uppercase tracking-widest">Hauswartung aus Dietwil</span>
         </div>
-        <h1 class="font-display-lg text-2xl md:text-display-lg text-on-surface leading-tight">Ihr persönlicher Hausmeister – <span class="text-primary">direkt & zuverlässig.</span></h1>
+        <h1 class="font-display-lg text-[32px] font-bold tracking-tight md:text-display-lg text-on-surface leading-tight">Ihr persönlicher Hausmeister – <span class="text-primary">direkt & zuverlässig.</span></h1>
         <p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl">Kein Callcenter, kein wechselndes Personal. Bei Hauswartung Hecht sprechen Sie immer mit mir persönlich – dem Handwerker, der auch die Arbeit erledigt. Sorgfältig, fair im Preis und immer verbindlich.</p>
-        <div class="flex flex-wrap gap-3 pt-2">
+        <div class="hidden md:flex flex-wrap gap-3 pt-2">
           <span class="px-3 py-1 bg-white border border-outline-variant rounded font-label-sm text-label-sm text-on-surface-variant">📍 Kanton Zürich</span>
           <span class="px-3 py-1 bg-white border border-outline-variant rounded font-label-sm text-label-sm text-on-surface-variant">📍 Kanton Aargau</span>
           <span class="px-3 py-1 bg-white border border-outline-variant rounded font-label-sm text-label-sm text-on-surface-variant">📍 Kanton Zug</span>
           <span class="px-3 py-1 bg-white border border-outline-variant rounded font-label-sm text-label-sm text-on-surface-variant">📍 Kanton Luzern</span>
           <span class="px-3 py-1 bg-white border border-outline-variant rounded font-label-sm text-label-sm text-on-surface-variant">📍 Kanton Schwyz</span>
         </div>
-        <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 pt-2">
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-3 lg:gap-6 md:pt-2">
           <div class="flex items-center gap-3"><span class="material-symbols-outlined text-primary">handyman</span><span class="font-label-sm text-label-sm">Ausgebildeter Handwerker</span></div>
           <div class="flex items-center gap-3"><span class="material-symbols-outlined text-primary">person</span><span class="font-label-sm text-label-sm">Alles aus einer Hand</span></div>
           <div class="flex items-center gap-3"><span class="material-symbols-outlined text-primary">payments</span><span class="font-label-sm text-label-sm">Faire & klare Preise</span></div>
+          <div class="flex items-center gap-3 md:hidden"><span class="material-symbols-outlined text-primary">location_on</span><span class="font-label-sm text-label-sm">Kantone ZH, AG, ZG, LU und SZ</span></div>
         </div>
-        <div class="flex flex-wrap gap-4 pt-2">
-          <a href="/ueber-uns/" class="bg-primary text-on-primary font-label-sm text-label-sm px-8 py-4 rounded hover:shadow-lg transition-all active:scale-95 uppercase tracking-wider">MEHR ÜBER MICH</a>
-          <a href="/kontakt/" class="border border-on-surface-variant text-on-surface font-label-sm text-label-sm px-8 py-4 rounded hover:bg-surface-container transition-all active:scale-95 uppercase tracking-wider">JETZT KONTAKTIEREN</a>
+        <div class="flex flex-col md:flex-row md:flex-wrap gap-3 md:gap-4 pt-2 text-center">
+          <a href="/ueber-uns/" class="order-2 md:order-1 border border-on-surface-variant text-on-surface md:border-0 md:bg-primary md:text-on-primary font-label-sm text-label-sm px-8 py-4 rounded hover:shadow-lg transition-all active:scale-95 uppercase tracking-wider">MEHR ÜBER MICH</a>
+          <a href="/kontakt/" class="order-1 md:order-2 bg-primary text-on-primary md:bg-[#e6eff8] md:border md:border-on-surface-variant md:text-on-surface font-label-sm text-label-sm px-8 py-4 rounded hover:shadow-lg transition-all active:scale-95 uppercase tracking-wider">JETZT KONTAKTIEREN</a>
         </div>
       </div>
-      <div class="flex-1 relative">
+      <div class="flex-1 w-full relative">
         <div class="relative rounded-xl overflow-hidden shadow-2xl border border-outline-variant">
           <img alt="Petr Hecht – Gründer & Inhaber Hauswartung Hecht Dietwil"
-            class="w-full h-[560px] object-cover object-top"
+            class="w-full h-[420px] md:h-[560px] object-cover object-[50%_35%] md:object-top"
             src="/Petr-hecht.jpg"
             width="600" height="560" loading="eager" fetchpriority="high"/>
-          <div class="absolute bottom-6 left-6 right-6 bg-white/95 backdrop-blur-md p-5 rounded-lg border-l-4 border-primary">
+          <div class="absolute bottom-4 left-4 right-4 md:bottom-6 md:left-6 md:right-6 bg-white/95 backdrop-blur-md p-4 md:p-5 rounded-lg border-l-4 border-primary">
             <div class="flex items-center gap-4">
               <span class="material-symbols-outlined text-primary text-3xl">handyman</span>
               <div>
@@ -112,8 +113,8 @@
     </div>
   </section>
 
-  <section class="py-24 max-w-container-max mx-auto px-margin-mobile md:px-4 md:px-margin-desktop">
-    <div class="text-center mb-16">
+  <section class="py-14 md:py-24 max-w-container-max mx-auto px-margin-mobile md:px-4 md:px-margin-desktop">
+    <div class="text-center mb-10 md:mb-16">
       <h2 class="font-display-lg text-2xl md:text-headline-md text-on-surface mb-4">Was ich für Sie erledige</h2>
       <p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">Kein Auftrag zu klein, keine Aufgabe zu gross. Alles aus einer Hand – persönlich, sorgfältig und fair.</p>
     </div>
@@ -179,7 +180,7 @@
     </div>
   </section>
 
-  <section style="background:#e6eff8;" class="py-24 bg-surface-container">
+  <section style="background:#e6eff8;" class="py-14 md:py-24 bg-surface-container">
     <div class="max-w-container-max mx-auto px-margin-mobile md:px-4 md:px-margin-desktop">
       <div class="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-16 items-center">
         <div class="space-y-8">
@@ -213,7 +214,7 @@
     </div>
   </section>
 
-  <section class="py-24 max-w-container-max mx-auto px-margin-mobile md:px-4 md:px-margin-desktop">
+  <section class="py-14 md:py-24 max-w-container-max mx-auto px-margin-mobile md:px-4 md:px-margin-desktop">
     <h2 class="font-display-lg text-2xl md:text-headline-md text-on-surface mb-12 text-center">Häufige Fragen</h2>
     <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
       <div class="bg-white p-8 rounded-xl border border-outline-variant"><h3 class="font-headline-md text-[18px] mb-3 text-on-surface">Arbeiten Sie alleine?</h3><p class="font-body-md text-on-surface-variant">Ja – ich bin ein 1-Mann-Betrieb. Sie haben immer dieselbe Ansprechperson und dieselben Hände an Ihrer Liegenschaft.</p></div>
